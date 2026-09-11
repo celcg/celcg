@@ -6,7 +6,6 @@
 <td width="64%" valign="middle">
 <p><sub>SOFTWARE ENGINEERING · DATA · AI</sub></p>
 <h1>Celtia</h1>
-<h2>Software Engineer focused on Data & AI</h2>
 <p>Mathematics & Computer Science student building data-intensive software, machine learning systems, and backend applications.</p>
 <p><strong>● Interested in Software Engineering · Data Engineering · Machine Learning</strong></p>
 
@@ -14,7 +13,6 @@
 </td>
 <td width="36%" valign="middle" align="center">
 
-<h3>Software · Data · AI</h3>
 
 <p>
 Python · SQL · PySpark<br />

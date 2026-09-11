@@ -13,11 +13,24 @@
 <p><a href="https://github.com/celcg">GitHub</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/portrait?username=celcg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135427761%3Fv%3D4&color=1&v=recruiter-portrait-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/portrait?username=celcg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135427761%3Fv%3D4&color=1&v=recruiter-portrait-1&mode=dark" width="240px" alt="Celtia animated colored ASCII portrait" />
-</picture>
+
+<h3>Software · Data · AI</h3>
+
+<p>
+Python · SQL · PySpark<br />
+FastAPI · PostgreSQL<br />
+Machine Learning · Cloud
+</p>
+
+<p>
+<strong>Open to</strong><br />
+Software Engineering<br />
+Data Engineering<br />
+ML / AI Engineering
+</p>
+
 </td>
+
 </tr>
 </table>
 </div>

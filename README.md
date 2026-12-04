@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <table width="100%">
@@ -8,11 +7,8 @@
 <h1>Celtia</h1>
 <p>Mathematics & Computer Science student building data-intensive software, machine learning systems, and backend applications.</p>
 <p><strong>● Interested in Software Engineering · Data Engineering · Machine Learning</strong></p>
-
-<p><a href="https://github.com/celcg">GitHub</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
-
 
 <p>
 Python · SQL · PySpark<br />
@@ -28,7 +24,6 @@ ML / AI Engineering
 </p>
 
 </td>
-
 </tr>
 </table>
 </div>
@@ -130,15 +125,6 @@ ML / AI Engineering
 </tr>
 </table>
 
-<h2>GitHub activity</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=celcg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135427761%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=celcg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135427761%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Celtia contribution activity" />
-</picture>
-</p>
-
 <hr />
 
 <table width="100%">
@@ -147,12 +133,9 @@ ML / AI Engineering
 <h2>Interested in building data-driven software</h2>
 <p>Open to Software Engineering, Data Engineering, and ML/AI Engineering opportunities.</p>
 </td>
-
-
 </tr>
 </table>
 
 <p align="center">
 <sub>Celtia · Mathematics & Computer Science · Software Engineering · Data · AI</sub>
 </p>
-

@@ -148,9 +148,7 @@ ML / AI Engineering
 <p>Open to Software Engineering, Data Engineering, and ML/AI Engineering opportunities.</p>
 </td>
 
-<td width="38%" valign="middle" align="right">
-<a href="https://github.com/celcg">GitHub</a>
-</td>
+
 </tr>
 </table>
 
